@@ -4,14 +4,28 @@ This application works with your mobile data capture application like Kobo and M
 
 It fetches user's accurate location from GPS, then searches the selected map shape files for the area name that the user is located in, returns it to the mobile data capture application. The accurate location will not be cached anywhere, and the app can completely run offline.
 
-The name consists of one or more parts called 'fields'. The user can specify what fields will the name consist of. This can be done once the map is added, also from the popup menu that appears when the user long clicks on a map list item.
+The name consists of one or more parts called 'fields'. The user can specify what fields will the name consist of. This can be done once the map is added, also from the popup menu that appears when the user long-clicks on a map list item.
 
 ### Usage instructions
 
-When running the app for the first time, a welcome message will appear, and maps list will be empty.
-You can start adding maps by clicking on the + icon at the header of the application.
+#### First Run
 
-Then a file browser will opened and you can go and select the .zip file that contains map shape files.
+When running the app for the first time, a welcome message will appear, and maps list will be empty.
+You can start adding maps by clicking on the + icon at the header of the application:
+
+![Main Screen](https://raw.githubusercontent.com/NRCMERO/MDC_LocLookup/master/LocLookup/screenshots/sc1.JPG)
+
+#### Showing Pop-Up Menu
+
+You can show a list of operations that can be applied on the map after successfully being added, via long-clicking on the map item. As previously appears in the first screenshot, for every map you can: edit name, edit fields, and permanently delete.
+
+#### Selecting The Active Map
+
+A single click on a map item will select that map, a ✓ will appear on the selected map. Above, for example, Pakistan is selected. Selecting a map means that the app will look for your location only in that map.
+
+#### Picking a Map File
+
+When you click on the add icon mentioned before, a file browser will opened and you can go and select the .zip file that contains map shape files.
 A valid .zip file has to contain one, and only one file of the following types: *.shp, *.shx, and *.dbf. Missing one of these files or finding any duplicate will lead to a non-acceptable selection. Having redundant files is ok, they will simply be ignored.
 
 If you have Android M operating system or later on your phone, then you may see permission dialogs, please allow required permissions to have the app working properly.
@@ -19,4 +33,10 @@ If you have Android M operating system or later on your phone, then you may see 
 More about shape files: [Wikipedia](https://en.wikipedia.org/wiki/Shapefile)  
 Where they can be found: [Site #1](https://data.humdata.org/dataset)  
 
-When shape files are validated, a dialog with a list of all available fields is shown. The fields are like a set of information related to the areas provided within these files. You can select the fields that you like to be returned to the mobile data capture application.
+When shape files are validated, a dialog with a list of all available fields is shown. The fields are a set of information related to the areas provided within the shape files. You can select the fields that you like to be returned to the mobile data capture application.
+
+![Fields Selection](https://raw.githubusercontent.com/NRCMERO/MDC_LocLookup/master/LocLookup/screenshots/sc2.JPG)
+
+
+
+
