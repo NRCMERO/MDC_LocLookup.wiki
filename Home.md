@@ -17,7 +17,7 @@ You can start adding maps by clicking on the + icon at the header of the applica
 
 #### Showing Pop-Up Menu
 
-You can show a list of operations that can be applied on the map after successfully being added, via long-clicking on the map item. As previously appears in the first screenshot, for every map you can: edit name, edit fields, and permanently delete.
+You can show a list of operations that can be applied on the map after successfully being added, via long-clicking on the map item. As previously appears in the screenshot, for every map you can: edit name, edit fields, and permanently delete.
 
 #### Selecting The Active Map
 
