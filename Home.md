@@ -2,9 +2,9 @@ This application works with your mobile data capture application like Kobo and M
 
 ### How it works
 
-It fetches user's accurate location from GPS, then searches the selected map shape files for the area name that the user is located in, returns it to the mobile data capture application. The accurate location will not be cached anywhere, and the app can completely run offline.
+It fetches user's accurate location from GPS, then searches the selected map shape files for the area name that the user is located in, returns it to the mobile data capture application. The accurate location will not be cached anywhere. Also, the app can completely run offline.
 
-The name consists of one or more parts called 'fields'. The user can specify what fields will the name consist of. This can be done once the map is added, also from the popup menu that appears when the user long-clicks on a map list item.
+The name consists of one or more parts called 'fields', separated by a semi-colon (;). The user can specify what fields will form the name. And this can be done once the map is added, also from the popup menu.
 
 ### Usage instructions
 
