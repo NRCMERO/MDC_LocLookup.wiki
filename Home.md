@@ -49,7 +49,7 @@ You Android 4.2 or higher installed on your phone to be able to run the applicat
 
 ### Dependencies
 
-Some of non-native modules have been used, listed below:
+Here's a list of the non-native dependencies that have been used in the project:
 
 * [Map-Utils](https://github.com/googlemaps/android-maps-utils)
 * [Droppy](https://github.com/shehabic/Droppy)
