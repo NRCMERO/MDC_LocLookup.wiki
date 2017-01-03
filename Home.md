@@ -1,8 +1,8 @@
-This application works with your mobile data capture application like Kobo and Mobenzi. It will look up the name of the area where you are and return the name of that location to the mobile data capture application.
+This application works with your mobile data capture application like Kobo and [Mobenzi](https://www.mobenzi.com/). It will look up the name of the area where you are and return the name of that location to the mobile data capture application.
 
 ### How it works
 
-It fetches user's accurate location from GPS, then searches the selected map shape files for the area name that the user is located in, returns it to the mobile data capture application. The accurate location will not be cached anywhere. Also, the app can completely run offline.
+It fetches user's accurate location from GPS, then searches the selected map shape files for the area name that the user is located in, returns it to the mobile data capture application. The GPS location will not be cached anywhere. Also, the app can completely run offline.
 
 The name consists of one or more parts called 'fields', separated by a semi-colon (;). The user can specify what fields will form the name. And this can be done once the map is added, also from the popup menu.
 
@@ -17,7 +17,7 @@ You can start adding maps by clicking on the + icon at the header of the applica
 
 #### Showing Pop-Up Menu
 
-You can show a list of operations that can be applied on the map after successfully being added, via long-clicking on the map item. As previously appears in the screenshot, for every map you can: edit name, edit fields, and permanently delete.
+You can show a list of operations that can be applied on the map after successfully being added, via long-clicking on the map item. For every map you can: edit name, edit fields, and permanently delete.
 
 #### Selecting The Active Map
 
