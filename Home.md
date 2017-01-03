@@ -28,10 +28,10 @@ A single click on a map item will select that map, a ✓ will appear on the sele
 When you click on the add icon mentioned before, a file browser will opened and you can go and select the .zip file that contains map shape files.
 A valid .zip file has to contain one, and only one file of the following types: *.shp, *.shx, and *.dbf. Missing one of these files or finding any duplicate will lead to a non-acceptable selection. Having redundant files is ok, they will simply be ignored.
 
-If you have Android M operating system or later on your phone, then you may see permission dialogs, please allow required permissions to have the app working properly.
-
 More about shape files: [Wikipedia](https://en.wikipedia.org/wiki/Shapefile)  
 Where they can be found: [Site #1](https://data.humdata.org/dataset)  
+
+If you have Android M operating system or later on your phone, you will see permission request dialogs, please allow required permissions in order to have the app working properly.
 
 When shape files are validated, a dialog with a list of all available fields is shown. The fields are a set of information related to the areas provided within the shape files. You can select the fields that you like to be returned to the mobile data capture application.
 
