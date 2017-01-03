@@ -37,6 +37,22 @@ When shape files are validated, a dialog with a list of all available fields is 
 
 ![Fields Selection](https://raw.githubusercontent.com/NRCMERO/MDC_LocLookup/master/LocLookup/screenshots/sc2.JPG)
 
+### Running The Project
 
+This project has been created using Android Studio IDE. For running this project, you'll need to install Android Studio and android SDK on your machine. It's completely free. You can directly go to their [official website](https://developer.android.com/studio/index.html) and find more details.
 
+A compiled apk can be found in 'apk' directory directly in the project main directory, so you can install it on your phone if you don't like to open the project in Android Studio.
+
+### Supported Android Version
+
+You Android 4.2 or higher installed on your phone to be able to run the application.
+
+### Dependencies
+
+Some of non-native modules have been used, listed below:
+
+* [Map-Utils](https://github.com/googlemaps/android-maps-utils)
+* [Droppy](https://github.com/shehabic/Droppy)
+* [Materialish-Progress](https://github.com/pnikosis/materialish-progress)
+* [Material-File-Picker](https://github.com/nbsp-team/MaterialFilePicker)
 
