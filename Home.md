@@ -14,7 +14,7 @@ In order to allow [KoBoCollect](https://play.google.com/store/apps/details?id=or
 
 [![Question](https://raw.githubusercontent.com/NRCMERO/MDC_LocLookup/master/LocLookup/screenshots/sc3.JPG)](https://raw.githubusercontent.com/NRCMERO/MDC_LocLookup/master/LocLookup/screenshots/sc3.JPG)
 
-* Edit the field **Appearance (Advanced)** select **other** then type **ex:com.nrc.geoapp.getlocation**. That way KoBoCollect will find our app and fetch the area name from there.
+* Edit the field **Appearance (Advanced)** select **other** then type **ex:com.nrc.geoapp.getlocation** that way, KoBoCollect will find our app and fetch the area name from there.
 
 * Save the form you've just created, by clicking on **[ Save ]** button at the top.
 
