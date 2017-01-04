@@ -1,13 +1,13 @@
 # Building a compatible ODK form
 
-In order to allow [KoBoCollect](https://play.google.com/store/apps/details?id=org.koboc.collect.android) app get your area name from our MDC LocLookup app, these are the simple steps that you need:
+In order to allow [KoBoCollect](https://play.google.com/store/apps/details?id=org.koboc.collect.android) app get your area name from our MDC LocLookup app, here are the simple steps that you will need:
 
 #### Account Setup
 
 * Create an account at [Kobo](https://kobo.humanitarianresponse.info)
 * Click **[ New ]** button, then choose **[ + new form ]**
 * Fill all required fields then click **[ CREATE PROJECT ]** button
-* Now you have an empty form, you can start adding questions by clicking on **[ + ]** button
+* Now you have an empty form. You can start adding questions by clicking on the **[ + ]** button
 * Write the text of your question, say "Pickup your area name" and then click on **[ + Add Question ]** button
 * You'll find many ways to allow the user enter the answer. In our case, you can simply choose **[ abc Text ]**
 * Click on the settings icon **[ * ]** at the top of the icons list
@@ -23,7 +23,8 @@ In order to allow [KoBoCollect](https://play.google.com/store/apps/details?id=or
 #### KoBoCollect App Setup
 
 * Download [KoBoCollect](https://play.google.com/store/apps/details?id=org.koboc.collect.android) app on your phone.
-* Find **General Settings** (from the app header, after showing the popup), under URL, enter https://kc.humanitarianresponse.info
+* Find **General Settings** (from the app header, after showing the popup).
+* Under URL, enter https://kc.humanitarianresponse.info
 * Still in General Settings, enter your username and password
 * Go back to the main screen and click **[ Get Black Form ]** button
 * Choose your form, then click **[ Get Selected ]** button
